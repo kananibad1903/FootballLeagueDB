@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FL.BLL/FL.BLL.csproj" />
+  <Project Path="FL.DAL/FL.DAL.csproj" />
+  <Project Path="FL.UI/FL.UI.csproj" />
+</Solution>
